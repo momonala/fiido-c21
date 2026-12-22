@@ -1,3 +1,6 @@
 [submodule "FiidoRide"]
-	path = FiidoRideMo
+	path = FiidoRide
 	url = git@github.com:momonala/fiido-ride.git
+[submodule "FiidoRideApp"]
+	path = FiidoRideApp
+	url = git@github.com:momonala/fiido-ride-app.git
