@@ -6,7 +6,7 @@ Mods for the Fiido C21 e-bike:
 |---|---|---|
 | [Tail light](#tail-light) | A salvaged red LED strip, run by an Arduino Pro Mini off the display's light output | `back-lights/` |
 | Fiido Ride app | iOS app: riding HUD, Auto-Eco, auto power, ride logging over Bluetooth | `FiidoRide/` (submodule, [momonala/fiido-ride](https://github.com/momonala/fiido-ride)) |
-| FiidoRideApp | The same app for any Fiido C21 owner: no server, metric or imperial, shared over TestFlight | `FiidoRideApp/` (submodule, [momonala/fiido-ride-app](https://github.com/momonala/fiido-ride-app)) |
+| FiidoRideApp | The same app for any Fiido C21 owner: no account or server, shared over TestFlight | `FiidoRideApp/` (submodule, [momonala/fiido-ride-app](https://github.com/momonala/fiido-ride-app)) |
 
 ## Tail light
 
